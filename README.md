@@ -138,3 +138,13 @@ python "models/SSAE+Attention.py"
   실제로 자원 절감에 기여하는지를 정량적으로 확인했다.
 - 연구 질문(RQ)을 먼저 설계하고 그에 맞는 실험을 체계적으로 쌓아가는 논문 작성 프로세스를
   경험했다.
+
+<!-- docs:deployment:8568b91d -->
+## Deployment
+
+Keep deployment steps repeatable so any revision can be rolled back.
+
+- Back up persistent data before a schema change.
+- Roll out to one instance first and watch the error rate.
+- Keep the previous artifact available for rollback.
+<!-- /docs:deployment:8568b91d -->
